@@ -85,9 +85,9 @@ MongoDB
 
 <p align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=bohdan-strilets&show_icons=true&theme=transparent" />
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=bohdan-strilets&show_icons=true&theme=transparent)
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bohdan-strilets&layout=compact&theme=transparent" />
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=bohdan-strilets&layout=compact&theme=transparent)
 
 </p>
 
