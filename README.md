@@ -83,13 +83,7 @@ MongoDB
 
 # GitHub Stats
 
-<p align="center">
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=bohdan-strilets&show_icons=true&theme=transparent)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=bohdan-strilets&layout=compact&theme=transparent)
-
-</p>
+![Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=bohdan-strilets&theme=github)
 
 ---
 
